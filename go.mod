@@ -1,6 +1,6 @@
 module github.com/loft-sh/vcluster-candy
 
-go 1.26.11
+go 1.26.12
 
 require (
 	k8s.io/api v0.36.0
